@@ -1,14 +1,15 @@
 package Model;
 
 import Model.GameObject.Dimension;
+import Model.GameObject.GameObject;
 
 public class ExactPosition implements Position{
 
 
     @Override
-    public Dimension getPosition() {
+    public Dimension getPosition(GameObject g) {
 
-        return null;
+        return g.getPosition();
 
     }
 
